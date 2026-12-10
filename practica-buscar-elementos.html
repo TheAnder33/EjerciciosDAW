@@ -72,6 +72,10 @@
     }
     // 3. Con getElementsByName, obtén el select de categorías y muestra cuántas
     //    opciones tiene. ¿Qué tipo de colección devuelve?
+    const [select] = document.getElementsByName("categorias");
+    console.log(select.options.length);
+    console.log(document.getElementsByName("categorias").constructor.name);
+    // Respuesta: getElementsByName() devuelve un NodeList (una coleccion).
 
     // 4. Busca un id que no exista y muestra el resultado. Intenta leer su
     //    textContent. Escribe la versión segura.
